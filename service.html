@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | DevinaryLabs</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .glow-text { color: #2D5BFF; animation: glowing 2s infinite alternate; }
+    @keyframes glowing {
+      from { text-shadow: 0 0 5px #2D5BFF, 0 0 10px #2D5BFF; }
+      to { text-shadow: 0 0 20px #2D5BFF, 0 0 40px #2D5BFF; }
+    }
+    header { background: #000; }
+    header .nav-link { color: #fff !important; margin-left: 20px; }
+    header .nav-link:hover { color: #2D5BFF !important; text-shadow: 0 0 5px #2D5BFF; }
+    .section-title { font-weight: 700; margin-bottom: 20px; color: #2D5BFF; text-shadow: 0 0 6px rgba(45, 91, 255, 0.7); }
+    .service-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .service-card:hover { transform: translateY(-8px); box-shadow: 0 0 25px rgba(45, 91, 255, 0.4); }
+    footer { background: #000; color: #fff; padding: 20px 0; text-align: center; }
+    footer p { margin: 0; font-size: 14px; letter-spacing: 0.5px; }
+  </style>
+</head>
+<body>
+  
+  <!-- 🔥 Header -->
+  <header class="py-2 bg-dark shadow-sm">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="ChatGPT Image Sep 10, 2025, 07_25_56 PM.png" alt="Logo" style="height:40px; margin-right:10px;">
+          <h4 class="mb-0 fw-bold text-white">Devinary <span class="glow-text">Labs</span></h4>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link hover-glow" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link hover-glow" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link hover-glow active" href="service.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link hover-glow" href="portfolio.html">Portfolio</a></li>
+            <li class="nav-item"><a class="nav-link hover-glow" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 🔥 Services Page Content -->
+  <section id="services" class="py-5">
+    <div class="container" data-aos="fade-up">
+      <h2 class="text-center section-title">Our Services</h2>
+      <div class="row g-4 mt-4">
+        
+        <!-- Web Development -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow service-card text-center">
+            <i class="fas fa-laptop-code fa-3x text-primary mb-3"></i>
+            <h5>Web Development</h5>
+            <p>From static websites to dynamic web apps, we build scalable and responsive solutions tailored to your business needs.</p>
+          </div>
+        </div>
+        
+        <!-- App Development -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow service-card text-center">
+            <i class="fas fa-mobile-alt fa-3x text-primary mb-3"></i>
+            <h5>App Development</h5>
+            <p>Custom iOS and Android applications with seamless performance and engaging user experience.</p>
+          </div>
+        </div>
+        
+        <!-- UI/UX Designing -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow service-card text-center">
+            <i class="fas fa-pencil-ruler fa-3x text-primary mb-3"></i>
+            <h5>UI/UX Designing</h5>
+            <p>Wireframes, prototypes, and final designs that focus on usability and aesthetics for better customer engagement.</p>
+          </div>
+        </div>
+
+        <!-- Graphic Designing -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow service-card text-center">
+            <i class="fas fa-paint-brush fa-3x text-primary mb-3"></i>
+            <h5>Graphic Designing</h5>
+            <p>Logos, banners, posters, flyers, and branding materials designed to make your business stand out visually.</p>
+          </div>
+        </div>
+
+        <!-- Video Editing -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow service-card text-center">
+            <i class="fas fa-video fa-3x text-primary mb-3"></i>
+            <h5>Video Editing</h5>
+            <p>High-quality video edits, motion graphics, and promotional content that elevate your brand’s presence.</p>
+          </div>
+        </div>
+
+        <!-- Digital Marketing -->
+        <div class="col-md-4">
+          <div class="card p-4 shadow service-card text-center">
+            <i class="fas fa-bullhorn fa-3x text-primary mb-3"></i>
+            <h5>Digital Marketing</h5>
+            <p>SEO, social media marketing, and ad campaigns to help your business reach the right audience effectively.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔥 Footer -->
+  <footer>
+    <div class="container text-center">
+      <p>© 2025 DevinaryLabs. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap + AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>

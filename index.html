@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevinaryLabs | Software Development Company</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+
+    /* Glow for Labs */
+    .glow-text {
+      color: #2D5BFF;
+      animation: glowing 2s infinite alternate;
+    }
+    @keyframes glowing {
+      from { text-shadow: 0 0 5px #2D5BFF, 0 0 10px #2D5BFF; }
+      to { text-shadow: 0 0 20px #2D5BFF, 0 0 40px #2D5BFF; }
+    }
+
+    /* Hover glow */
+    .hover-glow:hover {
+      color: #2D5BFF !important;
+      text-shadow: 0 0 5px #2D5BFF, 0 0 10px #2D5BFF;
+      transition: 0.3s;
+    }
+    img.hover-glow:hover {
+      box-shadow: 0 0 15px #2D5BFF;
+      transition: 0.3s;
+    }
+
+    /* Header */
+    header {
+      background: #000;
+      padding: 10px 0;
+    }
+    header .nav-link {
+      color: #fff !important;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+    header .nav-link:hover {
+      color: #2D5BFF !important;
+      text-shadow: 0 0 5px #2D5BFF, 0 0 10px #2D5BFF;
+    }
+
+    /* Section Titles */
+    .section-title {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    /* Carousel */
+    .carousel-caption h1 { font-size: 3rem; font-weight: bold; }
+    .carousel-caption p { font-size: 1.2rem; }
+  </style>
+</head>
+<body>
+  <!-- 🔥 Header -->
+ <!-- ✅ Responsive Header -->
+<header class="py-2 bg-dark shadow-sm">
+  <div class="container">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <!-- Logo + Name -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="ChatGPT Image Sep 10, 2025, 07_25_56 PM.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <h4 class="mb-0 fw-bold text-white">Devinary <span class="glow-text">Labs</span></h4>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link hover-glow" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link hover-glow" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link hover-glow" href="service.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link hover-glow" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link hover-glow" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ✅ Extra CSS -->
+<style>
+  .glow-text {
+    color: #2D5BFF;
+    text-shadow: 0 0 8px rgba(45, 91, 255, 0.8), 0 0 15px rgba(45, 91, 255, 0.6);
+  }
+  .hover-glow {
+    color: #fff !important;
+    transition: all 0.3s ease;
+  }
+  .hover-glow:hover {
+    color: #2D5BFF !important;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.8);
+  }
+</style>
+
+  <!-- 🔥 Hero Slider -->
+ <section id="home">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" 
+             class="d-block w-100 hero-img" alt="Hero 1">
+        <div class="carousel-caption text-center">
+          <h1>Transforming Ideas Into <span class="text-primary">Reality</span></h1>
+          <p>We craft digital experiences that resonate with your audience.</p>
+          <a href="#portfolio" class="btn btn-primary btn-lg hover-glow">View Our Work</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" 
+             class="d-block w-100 hero-img" alt="Hero 2">
+        <div class="carousel-caption text-center">
+          <h1>Innovative <span class="text-primary">Software Solutions</span></h1>
+          <p>Building products that scale with your business.</p>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" 
+             class="d-block w-100 hero-img" alt="Hero 3">
+        <div class="carousel-caption text-center">
+          <h1>Creative <span class="text-primary">Designs</span></h1>
+          <p>Turning your vision into an engaging experience.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- ✅ CSS -->
+<style>
+  /* Images adjust on all screens */
+  .hero-img {
+    height: 90vh;
+    object-fit: cover;
+  }
+
+  /* Captions style */
+  .carousel-caption {
+    bottom: 20%;
+  }
+
+  /* Mobile adjustments */
+  @media (max-width: 768px) {
+    .hero-img {
+      height: 70vh;
+    }
+    .carousel-caption h1 {
+      font-size: 1.6rem;
+    }
+    .carousel-caption p {
+      font-size: 0.9rem;
+    }
+    .carousel-caption {
+      bottom: 10%;
+      padding: 0 15px;
+    }
+    .btn-lg {
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      color: #2D5BFF;
+    }
+  }
+</style>
+
+
+  <!-- 🔥 About Section -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container text-center" data-aos="fade-up">
+      <h2 class="section-title">About Us</h2>
+      <p class="lead mb-3">At DevinaryLabs, we believe in innovation, creativity, and cutting-edge technology.</p>
+      <p class="mb-3">Our mission is to deliver high-quality software solutions that help businesses scale and succeed in the digital world. With expertise in web development, mobile applications, and UI/UX design, our team is dedicated to turning your ideas into reality.</p>
+      <a href="about.html" class="btn btn-outline-primary hover-glow">View All</a>
+    </div>
+  </section>
+
+  <!-- 🔥 Services Section -->
+  <section id="services" class="py-5">
+    <div class="container text-center" data-aos="fade-up">
+      <h2 class="section-title">Our Services</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-4 shadow hover-glow">
+            <i class="fas fa-laptop-code fa-3x text-primary mb-3"></i>
+            <h5>Web Development</h5>
+            <p>Responsive and modern websites tailored to your needs.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 shadow hover-glow">
+            <i class="fas fa-mobile-alt fa-3x text-primary mb-3"></i>
+            <h5>App Development</h5>
+            <p>iOS & Android apps that scale with your business.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-4 shadow hover-glow">
+            <i class="fas fa-paint-brush fa-3x text-primary mb-3"></i>
+            <h5>UI/UX Design</h5>
+            <p>Creative interfaces and experiences your users will love.</p>
+          </div>
+        </div>
+      </div>
+      <a href="services.html" class="btn btn-outline-primary mt-4 hover-glow">View All</a>
+    </div>
+  </section>
+
+  <!-- 🔥 Portfolio Section -->
+  <section id="portfolio" class="py-5 bg-light">
+    <div class="container text-center" data-aos="fade-up">
+      <h2 class="section-title">Our Portfolio</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <img src="dynamc.png" class="img-fluid rounded hover-glow" alt="Portfolio 1">
+        </div>
+        <div class="col-md-4">
+          <img src="Untitled design (13).png" class="img-fluid rounded hover-glow" alt="Portfolio 2">
+        </div>
+        <div class="col-md-4">
+          <img src="cross app.png" class="img-fluid rounded hover-glow" alt="Portfolio 3">
+        </div>
+      </div>
+      <a href="portfolio.html" class="btn btn-outline-primary mt-4 hover-glow">View All</a>
+    </div>
+  </section>
+
+  <!-- 🔥 Team Section -->
+  <section id="team" class="py-5">
+    <div class="container text-center" data-aos="fade-up">
+      <h2 class="section-title">Meet Our Team Leaders</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+           
+            <h5 class="mt-3">Wahaj Ur Rehman Khan</h5>
+            <p>CEO & Founder</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+            
+            <h5 class="mt-3">Muhammad Zakariya Khan</h5>
+            <p>Graphic Designer</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+           
+            <h5 class="mt-3">Muhammad Hunzala</h5>
+            <p>Lead Developer</p>
+          </div>
+        </div>
+      </div>
+     
+    </div>
+  </section>
+
+ 
+  <!-- Bootstrap JS + AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
+<!-- 🔥 Footer -->
+<footer>
+  <div class="container text-center">
+    <p>© 2025 DevinaryLabs. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Footer CSS -->
+<style>
+  footer {
+    background: #000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+  }
+  footer p {
+    margin: 0;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+  }
+</style>
+<style>
+  /* ✅ Services Icons + Titles Permanent Blue */
+  #services .card i,
+  #services .card h5 {
+    color: #2D5BFF;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.6),
+                 0 0 12px rgba(45, 91, 255, 0.4);
+  }
+
+  /* ✅ Permanent Glow for "View All" Buttons */
+  a.btn-outline-primary.hover-glow,
+  a.btn-outline-primary.hover-glow:visited {
+    color: #2D5BFF !important;
+    border-color: #2D5BFF !important;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.6),
+                 0 0 12px rgba(45, 91, 255, 0.4);
+  }
+
+  a.btn-outline-primary.hover-glow:hover {
+    background: #2D5BFF !important;
+    color: #fff !important;
+    text-shadow: none;
+  }
+
+  /* ✅ About Section Title Glow */
+  #about .section-title {
+    color: #2D5BFF;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.7),
+                 0 0 12px rgba(45, 91, 255, 0.5);
+  }
+
+  /* ✅ Portfolio Section Title Glow */
+  #portfolio .section-title {
+    color: #2D5BFF;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.7),
+                 0 0 12px rgba(45, 91, 255, 0.5);
+  }
+
+  /* ✅ Team Section Title Glow */
+  #team .section-title {
+    color: #2D5BFF;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.7),
+                 0 0 12px rgba(45, 91, 255, 0.5);
+  }
+</style>
+<style>
+  /* ✅ Services Icons + Titles Permanent Blue */
+  #services .card i,
+  #services .card h5 {
+    color: #2D5BFF;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.6),
+                 0 0 12px rgba(45, 91, 255, 0.4);
+  }
+
+  /* ✅ Services Description (Paragraphs) Permanent Blue */
+  #services .card p {
+    color: #2D5BFF;
+    text-shadow: 0 0 4px rgba(45, 91, 255, 0.6),
+                 0 0 8px rgba(45, 91, 255, 0.4);
+  }
+
+  /* ✅ Permanent Glow for "View All" Buttons */
+  a.btn-outline-primary.hover-glow,
+  a.btn-outline-primary.hover-glow:visited {
+    color: #2D5BFF !important;
+    border-color: #2D5BFF !important;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.6),
+                 0 0 12px rgba(45, 91, 255, 0.4);
+  }
+
+  a.btn-outline-primary.hover-glow:hover {
+    background: #2D5BFF !important;
+    color: #fff !important;
+    text-shadow: none;
+  }
+
+  /* ✅ Section Titles Glow */
+  #about .section-title,
+  #services .section-title,
+  #portfolio .section-title,
+  #team .section-title {
+    color: #2D5BFF;
+    text-shadow: 0 0 6px rgba(45, 91, 255, 0.7),
+                 0 0 12px rgba(45, 91, 255, 0.5);
+  }
+</style>
+
